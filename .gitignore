@@ -1,0 +1,21 @@
+# Archivos de importación de recursos (generados automáticamente por Godot)
+.import/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de copia de seguridad de Godot
+*.backup
+*.swp
+
+# Configuración local del usuario (no necesaria para el repo)
+.editor_settings-3.tres
+.editor_settings-4.tres
+.godot/editor_settings-3.tres
+.godot/editor_settings-4.tres

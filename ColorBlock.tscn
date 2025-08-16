@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://dg3jtf0f0jjo5"]
+
+[ext_resource type="Script" uid="uid://bi4es4fqfot1x" path="res://scripts/ColorBlock.gd" id="1_1wrwb"]
+[ext_resource type="Texture2D" uid="uid://c7y56pgii3i50" path="res://assets/cockroach128x128.png" id="2_iayf2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iayf2"]
+radius = 34.0
+
+[node name="ColorBlock" type="Area2D"]
+script = ExtResource("1_1wrwb")
+
+[node name="Sprite" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_iayf2")
+
+[node name="Sprite" type="Sprite2D" parent="Sprite"]
+texture = ExtResource("2_iayf2")
