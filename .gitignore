@@ -19,3 +19,4 @@ Thumbs.db
 .editor_settings-4.tres
 .godot/editor_settings-3.tres
 .godot/editor_settings-4.tres
+*.godot/editor
