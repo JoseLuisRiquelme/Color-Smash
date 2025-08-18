@@ -1,21 +1,43 @@
-# Archivos de importación de recursos (generados automáticamente por Godot)
+# Godot
+.godot/
 .import/
+export_presets.cfg
 
-# Archivos temporales
-*.tmp
-*.temp
-*.log
+# VSCode
+.vscode/
 
-# Archivos de sistema
+# Sistema operativo (Windows / Mac / Linux)
 .DS_Store
 Thumbs.db
+ehthumbs.db
+desktop.ini
 
-# Archivos de copia de seguridad de Godot
-*.backup
+# Node.js (si alguna vez usaste npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Java / Android (si no lo usas, ignóralo)
+.gradle/
+.android/
+local.properties
+
+# Archivos personales accidentales
+*.log
+*.tmp
+*.bak
 *.swp
 
-# Configuración local del usuario (no necesaria para el repo)
-.editor_settings-3.tres
-.editor_settings-4.tres
-.godot/editor_settings-3.tres
-.godot/editor_settings-4.tres
+# Evitar cosas de usuario de Windows
+3D Objects/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+Contacts/
+Favorites/
+Links/
+Searches/
+AppData/
