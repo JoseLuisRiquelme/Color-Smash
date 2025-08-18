@@ -3,9 +3,12 @@ extends Node2D
 @onready var hud = $UI            # Nodo CanvasLayer con el HUD
 @onready var spawner = $ColorSpawner
 @onready var game_timer = $Timer  # Timer real para llevar el tiempo
+@onready var timer_label = $UI/HBoxContainer/TimerLabel
 
 var score: int = 0
 var target_color: String = ""
+
+var time_left = 30 #segundos iniciales de la cuenta regresiva
 
 func _ready():
 	# Mostrar la UI desde el inicio
@@ -30,9 +33,11 @@ func start_game():
 	target_color = spawner.colors[randi() % spawner.colors.size()]
 	hud.update_target(target_color)
 
-	# Iniciar spawner y timer real
+	 # Iniciar spawner y timer real
 	spawner.start_spawning()
-	game_timer.start()
+	time_left = 30
+	hud.update_timer(time_left)
+	game_timer.start(1.0) # Timer de 1 segundo, modo repetitivo
 
 func _on_block_spawned(block):
 	# Cuando aparece un bloque, escuchar si es clickeado
@@ -60,5 +65,8 @@ func _show_effect(color_name: String):
 
 func _on_game_timer_timeout():
 	# Aqui actualizamos el tiempo restante en la UI
-	var time_left = int(game_timer.time_left)
+	time_left -= 1
 	hud.update_timer(time_left)
+	if time_left <= 0:
+		game_timer.stop()
+		spawner.stop_spawning()
